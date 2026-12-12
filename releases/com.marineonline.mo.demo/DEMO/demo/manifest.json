@@ -1,0 +1,10 @@
+{
+  "appId": "com.marineonline.mo.demo",
+  "environment": "DEMO",
+  "channel": "demo",
+  "schemaVersion": 1,
+  "revision": 1,
+  "releaseId": "demo-1.1.1-977f137b48e0",
+  "historyPath": "history/demo-1.1.1-977f137b48e0/manifest.json",
+  "sha256": "723332866adcf7aa46525853bdc8f9bf4cf8dc46310b0e985338cd085231ad7f"
+}
