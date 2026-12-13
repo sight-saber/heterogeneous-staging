@@ -1,0 +1,151 @@
+{
+  "appId": "com.marineonline.mo.sit",
+  "environment": "SIT",
+  "channel": "beta",
+  "schemaVersion": 1,
+  "releaseId": "sit-1.0.1-995d36827c9c",
+  "updateType": "app",
+  "appVersion": "1.0.1",
+  "staticVersion": "1.0.0",
+  "bundledStaticVersion": "1.0.0",
+  "minAppVersion": "1.0.1",
+  "minSupportedAppVersion": "1.0.1",
+  "previousVersion": null,
+  "rollbackTarget": null,
+  "rollbackReason": null,
+  "mandatory": {
+    "app": false,
+    "static": false
+  },
+  "mandatoryReason": {
+    "app": null,
+    "static": null
+  },
+  "assets": {
+    "app": [
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "format": "deb",
+        "path": "app/1.0.1/linux/x64/Middle-Office---SIT-1.0.1-linux-amd64.deb",
+        "size": 113228280,
+        "sha512": "ntIMN5PLYE8C+Iu/nr11WFrtaYKuryZc1lXTvSJem7NhK7spmDeNfzez7dp0wfntha7Anof5dt//ogALPEbpKA=="
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "path": "app/1.0.1/linux/x64/Middle-Office---SIT-1.0.1-linux-x86_64.AppImage",
+        "size": 139119209,
+        "sha512": "LZQlmr5wZDUHthJgK702+tsFCiXTswZZzgEXXnMmeK+lDzYxa5dvOve5Z4TvrTYVCKk8lYPKd9WU7IFsgBaZYw=="
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "format": "rpm",
+        "path": "app/1.0.1/linux/x64/Middle-Office---SIT-1.0.1-linux-x86_64.rpm",
+        "size": 102147397,
+        "sha512": "5uegkK6lMZ5Tym+nYoRIriMSAqzw02mUsLnoul7RPj50zp618wnvDomMmdiqF4mAMiZOOOBWS+AfpPdd29NfoA=="
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "format": "dmg",
+        "path": "app/1.0.1/darwin/arm64/Middle-Office---SIT-1.0.1-mac-arm64.dmg",
+        "size": 131021512,
+        "sha512": "Lsj1FV9yK9gRjq1736EMYbsWPWzKrpBE+rePz8LyOyAp7YBqRMvmIyTgVO+CaerKk4hVPFrAHipK/jNw6T0/mw=="
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "format": "zip",
+        "path": "app/1.0.1/darwin/arm64/Middle-Office---SIT-1.0.1-mac-arm64.zip",
+        "size": 129833183,
+        "sha512": "QDN0U3EzLl5MjDk1e0/KoiY1Qsnl2NMg4yzKxN9B60L43JCoByAavefx1vOsXCu7xWmB8qCRbDqsol8aBN+LaQ=="
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "format": "dmg",
+        "path": "app/1.0.1/darwin/x64/Middle-Office---SIT-1.0.1-mac-x64.dmg",
+        "size": 138142348,
+        "sha512": "k0atOsA8pd4KBfs5sgEeAnZa97f23A2HktreyKx/lyHQcR8CUq9cw2bUozHj1ZxuNBTtoub7DaSFT/uWbA4rpw=="
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "format": "zip",
+        "path": "app/1.0.1/darwin/x64/Middle-Office---SIT-1.0.1-mac-x64.zip",
+        "size": 137115862,
+        "sha512": "YafO6CJA6Dn88F3BL4SwYkdB7rt2sxEi4dr/TD45UaZgX7WDcI2VCn0QUuvJYIIQh9UJIQVSCwBwCwv+l+FqiQ=="
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "format": "exe",
+        "path": "app/1.0.1/win32/x64/Middle-Office---SIT-1.0.1-win-x64-Setup.exe",
+        "size": 133923665,
+        "sha512": "lWXGwOzZqk8H/VmHcZ/PPDAgPIUXJ7h7ILzQHkpQeTgkMTxkw7vXXLfPEqLWcHpyKxUt4N2qFCY4SWKlPZOp0g=="
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "format": "appx",
+        "path": "app/1.0.1/win32/x64/Middle-Office---SIT-1.0.1-win-x64.appx",
+        "size": 177281582,
+        "sha512": "FKDy2QtxMRf+mASN9MomFF9ZSk2xkdSygOdNd7JTDL0vhjkl80iFzvZIvrZGSnF327nkQtUMiY1cdP8dz7g7jg=="
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "format": "msi",
+        "path": "app/1.0.1/win32/x64/Middle-Office---SIT-1.0.1-win-x64.msi",
+        "size": 139979113,
+        "sha512": "Z3kP6ROu/mw5+JtqPleI1oZ7HbHNhTYVcZI7/uAbYSGFNBiyLIjpL1d/BOOtx1qpfI9FUBiDXAEpdtIXW4EKBA=="
+      }
+    ],
+    "static": null,
+    "update": [
+      {
+        "path": "updates/1.0.1/beta-linux.yml",
+        "size": 761,
+        "sha512": "mQBNrf6k6RnUGHwu+gr2z5Rv1vnSjmHXZrycW95pxK2BoTb1dLzn5NUHOO+qeIw9E1wkJNKnf04ebiBqpDvX2Q=="
+      },
+      {
+        "path": "updates/1.0.1/beta-mac.yml",
+        "size": 591,
+        "sha512": "65pl6uM1lV628829Ni15I0xsgimuRPfUdX1o2IxFgWp96dhY/i8L1D2nIFuSFTwdiFid2PWt1tCCC6y950dtrw=="
+      },
+      {
+        "path": "updates/1.0.1/beta.yml",
+        "size": 383,
+        "sha512": "b/9EJgtzswj/ZjdOWXZrLcuOuFkGJgQJxC/ONO+iBkzAdDzg4xS1d4uHjOc1ZxCeVm3GkbCGO2NqEQqiZT3GNA=="
+      },
+      {
+        "path": "updates/1.0.1/Middle-Office---SIT-1.0.1-mac-arm64.zip.blockmap",
+        "size": 137252,
+        "sha512": "arePtROICstsg+sJM84ZAH8Tgrq/yDe9tJbQwWrAAw2ovJB+rjxlXcfMDsZjwW/TLyolKFNDLEb+4/3botszLQ=="
+      },
+      {
+        "path": "updates/1.0.1/Middle-Office---SIT-1.0.1-mac-x64.zip.blockmap",
+        "size": 144955,
+        "sha512": "nBaM4LKeWJJn0lnqVdLxjbGE064MLwQLB9ltgPNzZ/5KlXVzC7aHNRjIlsWGItIjMn43XIrkVINYtpPf0fhpbw=="
+      },
+      {
+        "path": "updates/1.0.1/Middle-Office---SIT-1.0.1-win-x64-Setup.exe.blockmap",
+        "size": 139614,
+        "sha512": "ySLWk5u9gBBSQHi9muCBbGTW3zW262+inB4zdFU+gN2WLl3uy7haCbWnp0/wOB9Se8+dIpw0lwsNIHqmwIYl2g=="
+      },
+      {
+        "path": "updates/1.0.1/SHA256SUMS.txt",
+        "size": 1652,
+        "sha512": "dfBO2KWYMWOC3zpnAqnpuVtpyZ82FTzhUlJmjdjmuKbP24jgUuLfLLGCnvelqwhbEfrd1cziT9bYcWYPyYciFw=="
+      },
+      {
+        "path": "updates/1.0.1/SHA512SUMS.txt",
+        "size": 2676,
+        "sha512": "6COc7HthCle2Ut9gwf8UfWZY9E9B4oxUNtKk/oI0ePUwWM2eQfZP3syiNmTNvjK71Nzmrr3/akjWR0jknUEDWg=="
+      }
+    ]
+  }
+}
