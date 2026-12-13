@@ -1,0 +1,10 @@
+{
+  "appId": "com.marineonline.mo.uat",
+  "environment": "UAT",
+  "channel": "beta",
+  "schemaVersion": 1,
+  "revision": 1,
+  "releaseId": "uat-1.0.1-995d36827c9c",
+  "historyPath": "history/uat-1.0.1-995d36827c9c/manifest.json",
+  "sha256": "61b1180b9aa3cd3f70cb86594c5bacded11c4dc57e5a4f3b02e2db0def0d6b61"
+}
