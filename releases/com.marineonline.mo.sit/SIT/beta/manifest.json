@@ -1,0 +1,10 @@
+{
+  "appId": "com.marineonline.mo.sit",
+  "environment": "SIT",
+  "channel": "beta",
+  "schemaVersion": 1,
+  "revision": 1,
+  "releaseId": "sit-1.0.1-995d36827c9c",
+  "historyPath": "history/sit-1.0.1-995d36827c9c/manifest.json",
+  "sha256": "e198a72f24dbb6a05689a68dc89c6be074cd930b721fb1daea8b0487717f42b9"
+}
