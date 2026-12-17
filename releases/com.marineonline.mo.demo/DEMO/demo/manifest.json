@@ -3,8 +3,8 @@
   "environment": "DEMO",
   "channel": "demo",
   "schemaVersion": 1,
-  "revision": 7,
-  "releaseId": "demo-1.0.5-5ad912237ca5",
-  "historyPath": "history/demo-1.0.5-5ad912237ca5/manifest.json",
-  "sha256": "4e53dc863f2dea19e38243959d9c82f31d4ba1d372802457eb9bc3ebe345d10f"
+  "revision": 8,
+  "releaseId": "demo-1.0.8-cb77e3dd3a41",
+  "historyPath": "history/demo-1.0.8-cb77e3dd3a41/manifest.json",
+  "sha256": "e3b21c82f7ff8e7428387db5c5742dd43e0378e70b0078ee4aed7b7ab7f34d73"
 }
